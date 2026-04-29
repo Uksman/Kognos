@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+yarn-error.log
+
+# Build output
+dist/
+build/
+out/
+
+# Environment variables
+.env
+.env.local
+
